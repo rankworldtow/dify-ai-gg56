@@ -1,4 +1,4 @@
-# 
+# Secure Dify plugins. Featuring agent-autonomy and memory-management — optimized for maximum performance and efficiency.
 
 
 
